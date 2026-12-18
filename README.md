@@ -56,10 +56,18 @@ locked down.
 | ![Upload preview](images/upload-preview.png) | ![Inventory](images/inventory.png) |
 | **Upload preview**: nothing is saved until you confirm | **Inventory**: status chips, search and group filters |
 
+### On mobile (dark theme)
+
 <p align="center">
-  <img src="images/inventory-mobile.png" alt="Inventory on a phone" width="300" />
-  &nbsp;&nbsp;
-  <img src="images/login.png" alt="Sign-in page" width="460" />
+  <img src="images/dashboard-mobile-dark.png" alt="Dashboard on a phone, dark theme" width="240" />
+  &nbsp;
+  <img src="images/inventory-mobile-dark.png" alt="Inventory on a phone, dark theme" width="240" />
+  &nbsp;
+  <img src="images/tasks-mobile-dark.png" alt="Tasks on a phone, dark theme" width="240" />
+</p>
+
+<p align="center">
+  <img src="images/login.png" alt="Sign-in page" width="560" />
 </p>
 
 ## Architecture
