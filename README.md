@@ -179,7 +179,7 @@ oxlint and oxfmt, Husky pre-push checks.
 
 I gathered the requirements with the business, made the product, architecture and
 security decisions, and tested everything against real use. I built it with AI pair
-programming (Claude Code), reviewing each change and verifying it with tests and
+programming, reviewing each change and verifying it with tests and
 independent reviews.
 
 ## About this repository
